@@ -1,6 +1,6 @@
 {
     "name": "doppar/cynosure",
-    "description": "A dashboard, job history and alerts for Doppar queues",
+    "description": "A live dashboard for Doppar queues, with graphs, failed job retries, worker control and alerts.",
     "type": "library",
     "license": "MIT",
     "keywords": [
@@ -26,9 +26,9 @@
     "require": {
         "php": "^8.5",
         "ext-pdo": "*",
-        "doppar/framework": "^4.11",
-        "doppar/guard": "^4.0",
-        "doppar/queue": "^4.3"
+        "doppar/framework": "4.*",
+        "doppar/guard": "4.*",
+        "doppar/queue": "4.*"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.1",
