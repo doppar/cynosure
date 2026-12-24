@@ -13,9 +13,11 @@
 
 ## About Doppar Cynosure
 
-Doppar Cynosure is a dashboard for the Doppar queue. It shows how many jobs run and fail, how long they take, how long they wait, and what every worker is doing. You can read the error of a failed job, retry or delete it, pause or clear a queue, and restart the workers from the browser.
+Doppar Cynosure gives your queues a live dashboard. See at a glance whether your jobs are running, waiting or failing, with graphs from the last hour to the last 30 days. When a job fails, open the full error, fix the cause and retry it from the browser. You can also pause a queue, clear it or restart its workers.
 
-Access is controlled by two Guard abilities, and nobody can open the dashboard until your application defines them. Cynosure sends an email or a chat message when a queue becomes slow, when jobs keep failing, or when no worker is running. It works with the database and Redis queue connections, saves its numbers in small batches so that busy workers stay fast, and needs no Node.js or build step.
+You don't have to keep the page open. Cynosure alerts you by email, Slack, Discord or webhook when a queue slows down, jobs keep failing or no worker is running.
+
+The dashboard is private by default: [Guard](https://github.com/doppar/guard) abilities decide who may look and who may act. It works with the database and Redis queues, and there is nothing to build.
 
 ## Documentation
 
